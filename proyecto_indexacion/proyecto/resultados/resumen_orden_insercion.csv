@@ -1,0 +1,25 @@
+n,orden,estructura,tiempo_s,altura,comparaciones,rotaciones
+1000,aleatorio,AVL,0.0041,12,8809,741
+1000,aleatorio,BST sin balancear,0.0032,24,12031,0
+1000,ascendente,AVL,0.0044,10,8977,990
+1000,ascendente,BST sin balancear,0.0283,1000,499500,0
+1000,descendente,AVL,0.0024,10,8977,990
+1000,descendente,BST sin balancear,0.0266,1000,499500,0
+5000,aleatorio,AVL,0.0151,15,55738,3531
+5000,aleatorio,BST sin balancear,0.0068,28,67729,0
+5000,ascendente,AVL,0.0191,13,56809,4987
+5000,ascendente,BST sin balancear,0.7190,5000,12497500,0
+5000,descendente,AVL,0.0143,13,56809,4987
+5000,descendente,BST sin balancear,0.6515,5000,12497500,0
+10000,aleatorio,AVL,0.0245,16,121103,6975
+10000,ascendente,AVL,0.0265,14,123617,9986
+10000,descendente,AVL,0.0270,14,123617,9986
+100000,aleatorio,AVL,0.4092,20,1546988,70067
+100000,ascendente,AVL,0.3504,17,1568929,99983
+100000,descendente,AVL,0.4040,17,1568929,99983
+500000,aleatorio,AVL,3.0168,23,8904120,348222
+500000,ascendente,AVL,2.0405,19,8975713,499981
+500000,descendente,AVL,1.9331,19,8975713,499981
+1000000,aleatorio,AVL,7.2361,24,18871038,698139
+1000000,ascendente,AVL,4.4386,20,18951425,999980
+1000000,descendente,AVL,4.3908,20,18951425,999980

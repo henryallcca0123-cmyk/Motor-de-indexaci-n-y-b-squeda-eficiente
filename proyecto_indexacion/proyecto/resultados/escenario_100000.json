@@ -1,0 +1,131 @@
+{
+  "n": 100000,
+  "lectura_s": 0.16107884799998828,
+  "mem_registros_mb": 34.9375,
+  "mem_avl_mb": 7.66015625,
+  "mem_trie_mb": 5.35546875,
+  "mem_heap_mb": 3.8125,
+  "avl_comparaciones_construccion": 1548262,
+  "avl_rotaciones_construccion": 69795,
+  "avl_reestructuraciones_construccion": 46604,
+  "heap_comparaciones_construccion": 187959,
+  "trie_pasos_construccion": 1342696,
+  "avl_s": 0.39602418433333736,
+  "avl_s_min": 0.37373284499997794,
+  "avl_s_max": 0.43793928000002325,
+  "trie_s": 0.2557657889999992,
+  "trie_s_min": 0.23054131600000005,
+  "trie_s_max": 0.29254701400000727,
+  "heap_s": 0.04855399266666419,
+  "heap_s_min": 0.047095580000018344,
+  "heap_s_max": 0.04975124699998901,
+  "indices_s": 0.7003439660000007,
+  "reps_construccion": 3,
+  "altura_avl": 20,
+  "nodos_trie": 17995,
+  "memoria_total_estructuras_mb": 51.765625,
+  "consultas_motor": 2000,
+  "consultas_secuencial": 20,
+  "busq_existente_avl_us": 1.6476554999940163,
+  "busq_existente_avl_comparaciones": 15.9955,
+  "busq_existente_seq_us": 551.8194499998685,
+  "busq_inexistente_avl_us": 0.8264174999936813,
+  "busq_inexistente_avl_comparaciones": 17.452,
+  "busq_inexistente_seq_us": 1205.508200000338,
+  "rango_avl_us": 26.759701999992558,
+  "rango_avl_comparaciones": 118.036,
+  "rango_resultados_prom": 101.0,
+  "rango_seq_us": 2347.1349499999405,
+  "prefijos": [
+    {
+      "prefijo": "Gar",
+      "resultados": 8272,
+      "trie_us": 1249.8963999973967,
+      "seq_us": 27885.59799998325,
+      "trie_pasos": 1542.0
+    },
+    {
+      "prefijo": "Garc",
+      "resultados": 3299,
+      "trie_us": 467.195199996695,
+      "seq_us": 36032.58000001119,
+      "trie_pasos": 619.0
+    },
+    {
+      "prefijo": "García T",
+      "resultados": 63,
+      "trie_us": 12.584399996740103,
+      "seq_us": 34608.04000002326,
+      "trie_pasos": 18.0
+    },
+    {
+      "prefijo": "Ma",
+      "resultados": 1614,
+      "trie_us": 238.87579999950503,
+      "seq_us": 27539.062000016656,
+      "trie_pasos": 312.0
+    },
+    {
+      "prefijo": "Huam",
+      "resultados": 3434,
+      "trie_us": 313.69039999731285,
+      "seq_us": 29287.78500000817,
+      "trie_pasos": 312.0
+    },
+    {
+      "prefijo": "Cal",
+      "resultados": 1725,
+      "trie_us": 267.1706000000995,
+      "seq_us": 31269.602000008945,
+      "trie_pasos": 314.0
+    },
+    {
+      "prefijo": "Zú",
+      "resultados": 1616,
+      "trie_us": 276.07399999851623,
+      "seq_us": 28701.527999999144,
+      "trie_pasos": 312.0
+    },
+    {
+      "prefijo": "Xyz",
+      "resultados": 0,
+      "trie_us": 3.254000000652013,
+      "seq_us": 28493.846000003487,
+      "trie_pasos": 1.0
+    }
+  ],
+  "topk": [
+    {
+      "k": 10,
+      "heap_us": 11.420674999982339,
+      "heap_comparaciones": 54.0,
+      "ordenar_todo_us": 229722.83633332798
+    },
+    {
+      "k": 100,
+      "heap_us": 198.73937999989266,
+      "heap_comparaciones": 1213.0,
+      "ordenar_todo_us": 229722.83633332798
+    },
+    {
+      "k": 1000,
+      "heap_us": 3507.905805000036,
+      "heap_comparaciones": 18929.0,
+      "ordenar_todo_us": 229722.83633332798
+    }
+  ],
+  "orden_primeros1000_avl_us": 113.11734999992495,
+  "orden_completo_avl_s": 0.02452583800001662,
+  "orden_completo_sort_s": 0.22636056900000767,
+  "insercion_us": 10.351098999990427,
+  "insercion_avl_comparaciones": 19.999,
+  "insercion_heap_comparaciones": 2.277,
+  "insercion_trie_pasos": 15.0,
+  "actualizacion_us": 7.880324000012706,
+  "eliminacion_us": 6.712544000009757,
+  "eliminacion_avl_comparaciones": 16.491,
+  "eliminacion_rotaciones_por_op": 0.348,
+  "elementos_final": 100000,
+  "verificacion_consistencia_s": 0.1167665609999915,
+  "altura_final_avl": 20
+}

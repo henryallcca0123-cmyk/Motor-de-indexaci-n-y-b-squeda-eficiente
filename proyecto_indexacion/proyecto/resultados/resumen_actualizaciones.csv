@@ -1,0 +1,6 @@
+escenario,n,insercion_us,actualizacion_us,eliminacion_us,insercion_avl_comp,eliminacion_avl_comp,eliminacion_rotaciones_por_op,verificacion_consistencia_s
+E01,1000,7.6,4.0,3.2,12.5,8.7,0.69,0.00
+E02,10000,8.1,5.8,4.6,15.7,13.1,0.38,0.01
+E03,100000,10.4,7.9,6.7,20.0,16.5,0.35,0.12
+E04,500000,18.6,9.0,8.1,21.9,18.8,0.35,0.61
+E05,1000000,33.7,10.2,9.2,22.0,19.9,0.39,1.30

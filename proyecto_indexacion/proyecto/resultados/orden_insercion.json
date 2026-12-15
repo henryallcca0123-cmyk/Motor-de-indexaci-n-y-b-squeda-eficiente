@@ -1,0 +1,218 @@
+[
+  {
+    "n": 1000,
+    "orden": "aleatorio",
+    "estructura": "AVL",
+    "tiempo_s": 0.0041243790000180525,
+    "altura": 12,
+    "comparaciones": 8809,
+    "rotaciones": 741
+  },
+  {
+    "n": 1000,
+    "orden": "aleatorio",
+    "estructura": "BST sin balancear",
+    "tiempo_s": 0.0032148750000260407,
+    "altura": 24,
+    "comparaciones": 12031,
+    "rotaciones": 0
+  },
+  {
+    "n": 1000,
+    "orden": "ascendente",
+    "estructura": "AVL",
+    "tiempo_s": 0.004364478999946186,
+    "altura": 10,
+    "comparaciones": 8977,
+    "rotaciones": 990
+  },
+  {
+    "n": 1000,
+    "orden": "ascendente",
+    "estructura": "BST sin balancear",
+    "tiempo_s": 0.02833409799995934,
+    "altura": 1000,
+    "comparaciones": 499500,
+    "rotaciones": 0
+  },
+  {
+    "n": 1000,
+    "orden": "descendente",
+    "estructura": "AVL",
+    "tiempo_s": 0.00242187499998181,
+    "altura": 10,
+    "comparaciones": 8977,
+    "rotaciones": 990
+  },
+  {
+    "n": 1000,
+    "orden": "descendente",
+    "estructura": "BST sin balancear",
+    "tiempo_s": 0.02664977199998475,
+    "altura": 1000,
+    "comparaciones": 499500,
+    "rotaciones": 0
+  },
+  {
+    "n": 5000,
+    "orden": "aleatorio",
+    "estructura": "AVL",
+    "tiempo_s": 0.01511942799999133,
+    "altura": 15,
+    "comparaciones": 55738,
+    "rotaciones": 3531
+  },
+  {
+    "n": 5000,
+    "orden": "aleatorio",
+    "estructura": "BST sin balancear",
+    "tiempo_s": 0.006789045999994414,
+    "altura": 28,
+    "comparaciones": 67729,
+    "rotaciones": 0
+  },
+  {
+    "n": 5000,
+    "orden": "ascendente",
+    "estructura": "AVL",
+    "tiempo_s": 0.019126301999961015,
+    "altura": 13,
+    "comparaciones": 56809,
+    "rotaciones": 4987
+  },
+  {
+    "n": 5000,
+    "orden": "ascendente",
+    "estructura": "BST sin balancear",
+    "tiempo_s": 0.7190165920000027,
+    "altura": 5000,
+    "comparaciones": 12497500,
+    "rotaciones": 0
+  },
+  {
+    "n": 5000,
+    "orden": "descendente",
+    "estructura": "AVL",
+    "tiempo_s": 0.014277131000028476,
+    "altura": 13,
+    "comparaciones": 56809,
+    "rotaciones": 4987
+  },
+  {
+    "n": 5000,
+    "orden": "descendente",
+    "estructura": "BST sin balancear",
+    "tiempo_s": 0.6515231749999657,
+    "altura": 5000,
+    "comparaciones": 12497500,
+    "rotaciones": 0
+  },
+  {
+    "n": 10000,
+    "orden": "aleatorio",
+    "estructura": "AVL",
+    "tiempo_s": 0.024545060000036756,
+    "altura": 16,
+    "comparaciones": 121103,
+    "rotaciones": 6975
+  },
+  {
+    "n": 10000,
+    "orden": "ascendente",
+    "estructura": "AVL",
+    "tiempo_s": 0.026458239000021422,
+    "altura": 14,
+    "comparaciones": 123617,
+    "rotaciones": 9986
+  },
+  {
+    "n": 10000,
+    "orden": "descendente",
+    "estructura": "AVL",
+    "tiempo_s": 0.027020054999979948,
+    "altura": 14,
+    "comparaciones": 123617,
+    "rotaciones": 9986
+  },
+  {
+    "n": 100000,
+    "orden": "aleatorio",
+    "estructura": "AVL",
+    "tiempo_s": 0.40924412200001825,
+    "altura": 20,
+    "comparaciones": 1546988,
+    "rotaciones": 70067
+  },
+  {
+    "n": 100000,
+    "orden": "ascendente",
+    "estructura": "AVL",
+    "tiempo_s": 0.3504242340000019,
+    "altura": 17,
+    "comparaciones": 1568929,
+    "rotaciones": 99983
+  },
+  {
+    "n": 100000,
+    "orden": "descendente",
+    "estructura": "AVL",
+    "tiempo_s": 0.40398206000003256,
+    "altura": 17,
+    "comparaciones": 1568929,
+    "rotaciones": 99983
+  },
+  {
+    "n": 500000,
+    "orden": "aleatorio",
+    "estructura": "AVL",
+    "tiempo_s": 3.0167973509999797,
+    "altura": 23,
+    "comparaciones": 8904120,
+    "rotaciones": 348222
+  },
+  {
+    "n": 500000,
+    "orden": "ascendente",
+    "estructura": "AVL",
+    "tiempo_s": 2.040507495999975,
+    "altura": 19,
+    "comparaciones": 8975713,
+    "rotaciones": 499981
+  },
+  {
+    "n": 500000,
+    "orden": "descendente",
+    "estructura": "AVL",
+    "tiempo_s": 1.9330830609999907,
+    "altura": 19,
+    "comparaciones": 8975713,
+    "rotaciones": 499981
+  },
+  {
+    "n": 1000000,
+    "orden": "aleatorio",
+    "estructura": "AVL",
+    "tiempo_s": 7.236118721000025,
+    "altura": 24,
+    "comparaciones": 18871038,
+    "rotaciones": 698139
+  },
+  {
+    "n": 1000000,
+    "orden": "ascendente",
+    "estructura": "AVL",
+    "tiempo_s": 4.438642276999985,
+    "altura": 20,
+    "comparaciones": 18951425,
+    "rotaciones": 999980
+  },
+  {
+    "n": 1000000,
+    "orden": "descendente",
+    "estructura": "AVL",
+    "tiempo_s": 4.390798975999985,
+    "altura": 20,
+    "comparaciones": 18951425,
+    "rotaciones": 999980
+  }
+]

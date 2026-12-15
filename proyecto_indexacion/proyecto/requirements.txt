@@ -1,0 +1,4 @@
+# El motor (paquete motor/) solo usa la biblioteca estándar de Python 3.10+.
+# Las siguientes dependencias son SOLO para gráficos e informe (scripts auxiliares):
+matplotlib
+reportlab
